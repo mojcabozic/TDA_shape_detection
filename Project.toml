@@ -1,0 +1,14 @@
+name = "TDA_shape_detection"
+uuid = "8e188975-feb4-4def-b4fd-cffb56fba345"
+version = "0.1.0"
+authors = ["Mojca Bozic <mojcacheer@gmail.com>"]
+
+[deps]
+GLMakie = "e9467ef8-e4e7-5192-8a1a-b1aee30e663a"
+JLD2 = "033835bb-8acc-5ee8-8aae-3f567f8a3819"
+MultivariateStats = "6f286f6a-111f-5878-ab1e-185364afe411"
+
+[compat]
+GLMakie = "0.13.17"
+JLD2 = "0.6.7"
+MultivariateStats = "0.10.5"
